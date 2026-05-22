@@ -1,153 +1,60 @@
-# 📦 Factory Reallocation & Shipping Optimization Recommendation System
+📊 Product Line Profitability & Margin Performance Analysis
 
-An intelligent decision-support system that optimizes factory allocation and shipping performance using Machine Learning, simulation, and optimization techniques.
+A data-driven analytics project focused on evaluating product-level and division-level profitability for Nassau Candy Distributor. This project transforms raw sales data into actionable insights to improve margin performance, pricing strategies, and product portfolio decisions.
 
----
+🚀 Project Overview
 
-## 🚀 Project Overview
+In many distribution businesses, high sales volume does not always translate to high profitability. This project identifies:
 
-Traditional logistics systems rely on static rules for assigning products to factories. This often results in:
+High-performing products that drive real profit
+Low-margin, high-volume products that reduce efficiency
+Underperforming divisions with structural margin issues
+Cost-heavy products requiring optimization
 
-- 🚚 Longer shipping lead times  
-- 💸 Increased operational costs  
-- 📉 Reduced profit margins  
+The goal is to enable smarter business decisions using data analytics instead of intuition.
 
-This project introduces a **data-driven approach** to improve logistics by predicting outcomes and recommending optimal factory-product assignments.
+📌 Key Features
+📈 Product-Level Profitability Analysis
+Gross profit & margin ranking
+Profit contribution insights
+🏢 Division Performance Evaluation
+Revenue vs Profit comparison
+Margin distribution across divisions
+⚠️ Margin Risk Identification
+Detection of low-margin products
+Cost inefficiency analysis
+📊 Pareto Analysis (80/20 Rule)
+Identifies top products contributing to majority of profit
+🔍 Cost vs Sales Diagnostics
+Scatter plot analysis to detect pricing inefficiencies
+📊 KPIs Used
+Gross Margin (%)
+Profit per Unit
+Revenue Contribution
+Profit Contribution
+Margin Volatility
+🛠️ Tech Stack
+Python (Pandas, NumPy)
+Data Visualization (Matplotlib / Seaborn / Plotly)
+Streamlit (for dashboard)
+Excel / CSV Dataset
+📉 Insights Generated
+A small percentage of products contribute to most of the profit
+Some high-sales products have low margins
+Certain divisions show strong revenue but weak profitability
+Cost-heavy products impact overall efficiency
+💡 Business Recommendations
+Focus on high-margin products for growth
+Reprice or optimize low-margin high-volume items
+Negotiate costs for expensive products
+Consider discontinuing consistently underperforming products
+📌 Deliverables
+📄 Research Paper (EDA + Insights + Recommendations)
+📊 Interactive Streamlit Dashboard
+📈 Visual Analytics (Graphs & Charts)
+🎯 Conclusion
 
----
-
-## 🎯 Objectives
-
-- Predict shipping lead times using machine learning  
-- Simulate different factory allocation scenarios  
-- Recommend optimal product-to-factory assignments  
-- Balance efficiency and profitability  
-
----
-
-## 🧠 Key Features
-
-### 🔹 Predictive Modeling
-- Models Used:
-  - Linear Regression
-  - Random Forest Regressor
-  - Gradient Boosting Regressor
-- Predicts shipping lead time based on:
-  - Product  
-  - Factory  
-  - Region  
-  - Shipping mode  
-
----
-
-### 🔹 Scenario Simulation Engine
-- Simulates alternative factory assignments  
-- Evaluates impact before implementation  
-- Helps in decision-making  
-
----
-
-### 🔹 Optimization System
-- Ranks factory options based on:
-  - Lead time reduction  
-  - Risk  
-  - Profit impact  
-
----
-
-### 🔹 Clustering Analysis
-- Identifies:
-  - Slow shipping routes  
-  - Congested regions  
-  - Inefficient product-factory combinations  
-
----
-
-## 📊 Tech Stack
-
-- **Programming Language:** Python  
-- **Libraries:**
-  - Pandas  
-  - NumPy  
-  - Scikit-learn  
-- **Visualization:** Streamlit  
-- **Concepts:**
-  - Machine Learning  
-  - Data Analysis  
-  - Optimization Techniques  
-
----
-
-## 📁 Dataset Features
-
-| Feature | Description |
-|--------|------------|
-| Order ID | Unique order identifier |
-| Product Name | Name of the product |
-| Sales | Total sales value |
-| Units | Quantity sold |
-| Profit | Profit earned |
-| Region | Customer region |
-| Ship Mode | Shipping method |
-
----
-
-## ⚙️ Workflow
-
-1. **Data Preprocessing**
-   - Handle missing values  
-   - Normalize data  
-   - Encode categorical features  
-
-2. **Model Training**
-   - Train multiple regression models  
-   - Evaluate using RMSE, MAE, R²  
-
-3. **Clustering**
-   - Identify inefficient routes  
-
-4. **Simulation**
-   - Test alternative factory assignments  
-
-5. **Optimization**
-   - Generate best recommendations  
-
----
-
-## 📈 Key Performance Indicators (KPIs)
-
-- 📉 Lead Time Reduction (%)  
-- 💰 Profit Impact Stability  
-- 🎯 Recommendation Accuracy  
-- 📊 Scenario Confidence Score  
-
----
-
-## 🖥️ Streamlit Dashboard
-
-### Features:
-- Factory Optimization Simulator  
-- What-If Scenario Analysis  
-- Recommendation Dashboard  
-- Risk & Impact Panel  
-
-### User Controls:
-- Product Selector  
-- Region Filter  
-- Ship Mode Filter  
-- Optimization Priority Slider  
-
----
-
-## 💡 Use Case
-
-This system helps companies transition from:
-
-➡️ Descriptive Analytics  
-➡️ Predictive Analytics  
-➡️ Prescriptive Analytics  
-
----
+This project demonstrates how data analytics can drive strategic decisions, helping businesses improve profitability, reduce inefficiencies, and build a stronger product portfolio.
 
 ## 📸 Screenshots (Add Here)
 <img width="1895" height="1078" alt="image" src="https://github.com/user-attachments/assets/f167e133-c648-4636-97c3-cefaad849b5d" />
